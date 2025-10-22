@@ -1,6 +1,5 @@
 import { Col, Image, Row } from 'react-bootstrap';
 import Container from 'react-bootstrap/Container';
-import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 function Informacion() {
     return (
@@ -8,7 +7,7 @@ function Informacion() {
             <Row className="align-items-center">
                 <Col lg={6}>
                     <Image
-                        src="https://andespc.com/img/movil_header_logo.png"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU4VId241vphx3WJXpcp100fpAiDOk7o3zBQ&s"
                         fluid
                         style={{ width: '100%', height: 'auto', alignContent: 'center' }}
                         alt="Banner tecnología"
